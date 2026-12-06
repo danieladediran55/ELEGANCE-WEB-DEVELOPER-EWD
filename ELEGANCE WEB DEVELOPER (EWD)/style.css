@@ -1,0 +1,474 @@
+/* =========================
+   GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F3F6F9;
+    color: #243B53;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* =========================
+   HEADER / NAVIGATION
+========================= */
+
+#link {
+    width: 100%;
+    min-height: 75px;
+    background: #102A43;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 15px 25px;
+    flex-wrap: wrap;
+}
+
+#link a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+#link a:hover {
+    color: #D4A84F;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+body > h1 {
+    background: #102A43;
+    color: #D4A84F;
+    text-align: center;
+    padding: 35px 15px;
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+#intro {
+    text-align: center;
+    padding: 65px 20px;
+    background: #FFFFFF;
+}
+
+#intro h2 {
+    color: #102A43;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+#intro p {
+    color: #B58A35;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* =========================
+   HOME SECTION
+========================= */
+
+#home {
+    width: 100%;
+    padding: 65px 4%;
+    background: #F3F6F9;
+}
+
+/* Three columns */
+
+#home > div {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 25px;
+}
+
+/* IMAGE COLUMN */
+
+#home > div > img {
+    width: 30%;
+    max-width: 350px;
+    min-width: 0;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+    border: 4px solid #D4A84F;
+    box-shadow: 0 10px 30px rgba(16, 42, 67, 0.15);
+}
+
+/* INTRODUCTION COLUMN */
+
+#home > div > div:nth-of-type(1) {
+    width: 35%;
+    background: #FFFFFF;
+    padding: 28px;
+    border-radius: 18px;
+    border-top: 5px solid #D4A84F;
+    box-shadow: 0 8px 25px rgba(16, 42, 67, 0.08);
+}
+
+#home > div > div:nth-of-type(1) p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+    text-align: justify;
+    color: #526777;
+}
+
+#home > div > div:nth-of-type(1) p:last-child {
+    color: #102A43;
+    font-weight: bold;
+}
+
+/* WHY CHOOSE EWD COLUMN */
+
+#home > div > div:nth-of-type(2) {
+    width: 35%;
+    background: #102A43;
+    color: #FFFFFF;
+    padding: 28px;
+    border-radius: 18px;
+    border-top: 5px solid #D4A84F;
+    box-shadow: 0 8px 25px rgba(16, 42, 67, 0.15);
+}
+
+#home > div > div:nth-of-type(2) h3 {
+    color: #D4A84F;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+#home > div > div:nth-of-type(2) p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    color: #E5EDF5;
+}
+
+/* =========================
+   SOCIAL MEDIA SECTION
+========================= */
+
+#social {
+    background: #FFFFFF;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+#social h3 {
+    font-size: 27px;
+    color: #102A43;
+    margin-bottom: 20px;
+}
+
+#social ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+#social ul li img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+#social ul li img:hover {
+    transform: scale(1.2);
+}
+
+#social p {
+    color: #B58A35;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #102A43;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #D4A84F;
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media screen and (max-width: 1024px) {
+
+    #link {
+        gap: 25px;
+    }
+
+    body > h1 {
+        font-size: 30px;
+    }
+
+    #home {
+        padding: 40px 3%;
+    }
+
+    #home > div {
+        gap: 15px;
+    }
+
+    #home > div > img {
+        height: 450px;
+    }
+
+    #home > div > div:nth-of-type(1),
+    #home > div > div:nth-of-type(2) {
+        padding: 20px;
+    }
+
+    #home > div > div:nth-of-type(1) p,
+    #home > div > div:nth-of-type(2) p {
+        font-size: 13px;
+    }
+
+    #home > div > div:nth-of-type(2) h3 {
+        font-size: 17px;
+    }
+}
+
+/* =========================
+   ANDROID / SMALL TABLETS
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    #link {
+        gap: 15px;
+        padding: 18px 10px;
+    }
+
+    #link a {
+        font-size: 13px;
+    }
+
+    body > h1 {
+        font-size: 25px;
+        padding: 25px 10px;
+    }
+
+    #intro {
+        padding: 45px 15px;
+    }
+
+    #intro h2 {
+        font-size: 23px;
+    }
+
+    #intro p {
+        font-size: 15px;
+    }
+
+    #home > div {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #home > div > img {
+        width: 100%;
+        max-width: 500px;
+        height: 400px;
+    }
+
+    #home > div > div:nth-of-type(1),
+    #home > div > div:nth-of-type(2) {
+        width: 100%;
+        max-width: 600px;
+    }
+}
+
+/* =========================
+   SMALL ANDROID PHONES
+========================= */
+
+@media screen and (max-width: 480px) {
+
+    #link {
+        gap: 12px;
+        padding: 15px 8px;
+    }
+
+    #link a {
+        font-size: 11px;
+    }
+
+    body > h1 {
+        font-size: 21px;
+        letter-spacing: 1px;
+    }
+
+    #intro h2 {
+        font-size: 20px;
+    }
+
+    #intro p {
+        font-size: 14px;
+    }
+
+    #home {
+        padding: 30px 15px;
+    }
+
+    #home > div > img {
+        height: 300px;
+    }
+
+    #home > div > div:nth-of-type(1),
+    #home > div > div:nth-of-type(2) {
+        padding: 20px;
+    }
+
+    #home > div > div:nth-of-type(1) p,
+    #home > div > div:nth-of-type(2) p {
+        font-size: 14px;
+    }
+
+    #social h3 {
+        font-size: 23px;
+    }
+
+    footer h3 {
+        font-size: 14px;
+    }
+}
+
+
+
+/* ==============================
+   JAVASCRIPT INTERACTION STYLES
+============================== */
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    background: #102A43;
+    color: #D4A84F;
+    border: none;
+    font-size: 28px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* ACTIVE NAVIGATION */
+
+#link a.active {
+    color: #D4A84F;
+    border-bottom: 2px solid #D4A84F;
+    padding-bottom: 5px;
+}
+
+/* SCROLL TO TOP BUTTON */
+
+.scroll-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 50px;
+    height: 50px;
+    background: #102A43;
+    color: #D4A84F;
+    border: 2px solid #D4A84F;
+    border-radius: 50%;
+    font-size: 23px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: 0.3s ease;
+    z-index: 2000;
+}
+
+.scroll-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-top:hover {
+    background: #D4A84F;
+    color: #102A43;
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE NAVIGATION */
+
+@media screen and (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+        margin: 10px 15px 10px auto;
+    }
+
+    #link {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #link.active {
+        display: flex;
+    }
+
+    #link a {
+        padding: 8px;
+    }
+
+}
