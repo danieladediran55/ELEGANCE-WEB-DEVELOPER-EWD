@@ -175,40 +175,216 @@ body > h1 {
 #social {
     background: #FFFFFF;
     text-align: center;
-    padding: 45px 20px;
 }
+
+
+/* =====================================
+   EWD SOCIAL MEDIA SECTION
+===================================== */
+
+#social {
+    width: 100%;
+    background: #FFFFFF;
+    padding: 50px 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* SOCIAL MEDIA HEADING */
 
 #social h3 {
-    font-size: 27px;
     color: #102A43;
-    margin-bottom: 20px;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 25px;
 }
 
-#social ul {
+/* SOCIAL MEDIA LIST */
+
+#social .social-links {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 30px;
+    flex-wrap: wrap;
+    gap: 25px;
+
     list-style: none;
-    margin-bottom: 20px;
+    padding: 0;
+    margin: 0 auto 25px;
 }
 
-#social ul li img {
-    width: 40px;
-    height: 40px;
+/* SOCIAL MEDIA ITEMS */
+
+#social .social-links li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* SOCIAL MEDIA LINKS */
+
+#social .social-links li a {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #F3F6F9;
+    border: 2px solid #D4A84F;
+    border-radius: 50%;
+
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+/* SOCIAL MEDIA IMAGES */
+
+#social .social-links li a img {
+    width: 30px;
+    height: 30px;
+
     object-fit: contain;
-    transition: 0.3s ease;
+    display: block;
+
+    transition: transform 0.3s ease;
 }
 
-#social ul li img:hover {
-    transform: scale(1.2);
+/* HOVER EFFECT */
+
+#social .social-links li a:hover {
+    background: #102A43;
+    border-color: #102A43;
+    transform: translateY(-5px);
 }
+
+#social .social-links li a:hover img {
+    transform: scale(1.15);
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+#social .social-links li a:focus-visible {
+    outline: 3px solid #D4A84F;
+    outline-offset: 4px;
+}
+
+/* SOCIAL MEDIA DESCRIPTION */
 
 #social p {
     color: #B58A35;
-    font-weight: bold;
     font-size: 16px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin-top: 15px;
 }
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    #social {
+        padding: 40px 15px;
+    }
+
+    #social h3 {
+        font-size: 24px;
+    }
+
+    #social .social-links {
+        gap: 22px;
+    }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 480px) {
+
+    #social {
+        padding: 35px 12px;
+    }
+
+    #social h3 {
+        font-size: 21px;
+        margin-bottom: 20px;
+    }
+
+    #social .social-links {
+        gap: 18px;
+    }
+
+    #social .social-links li a {
+        width: 48px;
+        height: 48px;
+    }
+
+    #social .social-links li a img {
+        width: 26px;
+        height: 26px;
+    }
+
+    #social p {
+        font-size: 14px;
+        padding: 0 5px;
+    }
+
+}
+
+/* =====================================
+   SMALL MOBILE PHONES
+===================================== */
+
+@media screen and (max-width: 320px) {
+
+    #social {
+        padding: 25px 8px;
+    }
+
+    #social .social-links {
+        gap: 12px;
+    }
+
+    #social .social-links li a {
+        width: 44px;
+        height: 44px;
+    }
+
+    #social .social-links li a img {
+        width: 24px;
+        height: 24px;
+    }
+
+    #social p {
+        font-size: 13px;
+    }
+
+}
+
+/* =====================================
+   TOUCHSCREEN DEVICES
+===================================== */
+
+@media (hover: none) {
+
+    #social .social-links li a:hover {
+        transform: none;
+        background: #F3F6F9;
+        border-color: #D4A84F;
+    }
+
+    #social .social-links li a:active {
+        background: #102A43;
+        transform: scale(0.95);
+    }
+
+}
+
 
 /* =========================
    FOOTER
